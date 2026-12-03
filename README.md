@@ -1,15 +1,19 @@
 # vadiole skills
 
-Agent skills that carry a quality bar for UI work. Each one is a single `SKILL.md` with domain knowledge and the reasons behind it.
+My agent skills for building higher-quality apps, mostly on Android.
 
-| Skill | What it covers |
-| - | - |
-| [`vadiole-loading-states`](skills/vadiole-loading-states/SKILL.md) | Pacing loading states so they keep the flow: when to skip the skeleton, how long to keep it, and how it hands off to content. |
+Until AI is good at everything, I keep my experience and quality bars here. The goal is to inspire engineers and help them build great things.
 
 ## Install
 
-Copy a skill folder into your agent's skills directory, for example:
+Paste to your agent:
 
 ```
-cp -R skills/vadiole-loading-states ~/.claude/skills/
+Install the skills relevant to my projects from https://github.com/vadiole/skills with `npx skills@latest add vadiole/skills --skill <name>`.
 ```
+
+## Reference
+
+- **[vadiole-loading-states](skills/vadiole-loading-states/SKILL.md)**: Make waiting feel faster with well-paced loading states, skeletons and transitions.
+- **[vadiole-haptics](skills/vadiole-haptics/SKILL.md)**: Add consistent, high-quality haptics that elevate the user experience.
+- **[vadiole-touch](skills/vadiole-touch/SKILL.md)**: Improve touch interactions with larger tap targets, press feedback and smooth gestures.

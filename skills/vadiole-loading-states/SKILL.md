@@ -1,6 +1,6 @@
 ---
 name: vadiole-loading-states
-description: Pacing loading states so they keep the flow. Use when a tab switch, navigation, button or list waits on data, or when adding skeletons and spinners. Not for empty or error states.
+description: Use when a tab switch, navigation, button or list waits on data and the question is whether to show a loading state and for how long, or when a skeleton or spinner flashes or feels slow. Not for empty or error states.
 metadata:
   author: vadiole
   version: 1.0.0
