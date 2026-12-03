@@ -9,7 +9,8 @@ Until AI is good at everything, I keep my experience and quality bars here. The 
 Paste to your agent:
 
 ```
-Install the skills relevant to my projects from https://github.com/vadiole/skills with `npx skills@latest add vadiole/skills --skill <name>`.
+Install the skills relevant to my projects from https://github.com/vadiole/skills
+with `npx skills@latest add vadiole/skills --skill <name>`.
 ```
 
 ## Reference
