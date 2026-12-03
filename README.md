@@ -1,4 +1,4 @@
-# vadiole skills
+# Skills for High-Quality Apps
 
 My agent skills for building higher-quality apps, mostly on Android.
 
