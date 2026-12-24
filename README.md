@@ -18,3 +18,4 @@ with `npx skills@latest add vadiole/skills --skill <name>`.
 - **[vadiole-loading-states](skills/vadiole-loading-states/SKILL.md)**: Make waiting feel faster with well-paced loading states, skeletons and transitions.
 - **[vadiole-haptics](skills/vadiole-haptics/SKILL.md)**: Add consistent, high-quality haptics that elevate the user experience.
 - **[vadiole-touch](skills/vadiole-touch/SKILL.md)**: Improve touch interactions with larger tap targets, press feedback and smooth gestures.
+- **[vadiole-afk](skills/vadiole-afk/SKILL.md)**: Let an agent keep working while you're away: judgment calls settled by evidence, every change reviewed, and a stop before anything irreversible.
